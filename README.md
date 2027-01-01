@@ -6,7 +6,7 @@ Creator of **[OmniDoc](https://omnidoc.top/)** — a layout-preserving large-PDF
 
 ## Products & Official Links
 
-- **Web App:** [OmniDoc](https://omnidoc.top/) · [Free Online Document Translator](https://omnidoc.top/en/free/translate/) · [简体中文](https://omnidoc.top/zh/) · [日本語](https://omnidoc.top/ja/) · [Bahasa Melayu](https://omnidoc.top/ms/) · [Pricing](https://omnidoc.top/pricing/) · [Supported Formats](https://omnidoc.top/supported-formats/)
+- **Web App:** [OmniDoc](https://omnidoc.top/) · [Free Online Document Translator](https://omnidoc.top/en/free/translate/) · [简体中文](https://omnidoc.top/zh/) · [OmniDoc 日本語公式](https://omnidoc.top/ja/) · [Bahasa Melayu](https://omnidoc.top/ms/) · [Pricing](https://omnidoc.top/pricing/) · [Supported Formats](https://omnidoc.top/supported-formats/)
 - **Desktop Suite (Windows, macOS, Linux):** [download.omnidoc.top](https://download.omnidoc.top/) · [GitHub Releases (`v1.2.2`)](https://github.com/omnidocai/omnidoc/releases/tag/v1.2.2) · [Scoop Bucket](https://github.com/omnidocai/scoop-bucket) · [Homebrew Tap](https://github.com/omnidocai/homebrew-tap) · [Structured Extract](https://extract.omnidoc.top/) · [Microsoft Store](https://apps.microsoft.com/detail/9NV8D4H92Z70)
 - **Browser Extensions:** [Chrome Web Store](https://chromewebstore.google.com/detail/omnidoc/jjgmmfbklbmkehbhbepfnbeafkeacaoo) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ngedfjaglnflmglciclchijbcioldgik)
 - **Guides & Product Family:** [OmniDoc Guides](https://omnidoc.top/guides/) · [Product Family Encyclopedia](https://omnicoder.org/omnidoc/) · [API Docs](https://docs.omnidoc.top/en/)
